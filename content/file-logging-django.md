@@ -88,9 +88,6 @@ Exception: This is an unhandled exception
 
 Importantly, you won't see any results from print statements, which is why you can't use them for production logging.
 
-{% from 'mail.html' import mailchimp %}
-{{ mailchimp("Get alerted when I publish new blog posts", "Enter your email address", "Subscribe") }}
-
 ## How to set up file logging
 
 Now that you're sold on logging and you know how to use it in your code, you can set it up in your Django settings.

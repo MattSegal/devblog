@@ -258,9 +258,6 @@ Now if you go to `http://localhost:8000/` you should see a simple counter. If yo
 
 <div class="loom-embed"><iframe src="https://www.loom.com/embed/76bf5c576ff148aea4e0d332507ec381" frameborder="0" webkitallowfullscreen mozallowfullscreen allowfullscreen style="position: absolute; top: 0; left: 0; width: 100%; height: 100%;"></iframe></div>
 
-{% from 'mail.html' import mailchimp %}
-{{ mailchimp("Get alerted when I publish new blog posts", "Enter your email address", "Subscribe") }}
-
 ## Adding Babel
 
 Next we need at tool that lets us write JSX. We want to be able to write our React components like this:

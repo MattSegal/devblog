@@ -212,11 +212,6 @@ curl localhost --header "Host: fasfsadfs.com"
 There's [more](https://docs.nginx.com/nginx/admin-guide/web-server/web-server/#setting-up-virtual-servers) that you can do with virtual servers in NGINX,
 but what we've covered so far should be enough for you to understand their typical usage with Django. 
 
-
-{% from 'mail.html' import mailchimp %}
-{{ mailchimp("Get alerted when I publish new blog posts", "Enter your email address", "Subscribe") }}
-
-
 ## Location blocks
 
 Within a virtual server you can route the request based on the path.
@@ -602,5 +597,3 @@ If you liked this post then you might also like reading some other stuff I've wr
 - A little series on Postgres database backups [1](https://mattsegal.dev/postgres-backup-and-restore.html), [2](https://mattsegal.dev/postgres-backup-automate.html), [3](https://mattsegal.dev/restore-django-local-database.html)
 
 If you found some of the stuff about HTTP in this post confusing, I heartily recommend checking out Brian Will's "The Internet" videos to learn more about what HTTP, TCP, and ports are: [part 1](https://www.youtube.com/watch?v=DTQV7_HwF58), [part 2](https://www.youtube.com/watch?v=3fvUc2Dzr04&t=167s), [part 3](https://www.youtube.com/watch?v=_55PyDw0lGU), [part 4](https://www.youtube.com/watch?v=yz3lkSqioyU).
-
-And, of course, if you want to get updates on any new posts I write, you can subscribe to my blog's mailing list below.

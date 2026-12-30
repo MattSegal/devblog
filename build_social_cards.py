@@ -64,13 +64,13 @@ def draw_text(draw: ImageDraw, title: str):
     # Draw subtitle
     font = ImageFont.truetype(FONT, TITLE_FONT_SIZE)
     text = "\n".join(textwrap.wrap(title, width=CHAR_WIDTH))
-    tw, th = draw.textsize(text, font)
-    if tw > WIDTH or th > HEIGHT:
-        font = ImageFont.truetype(FONT, 0.8 * TITLE_FONT_SIZE)
-        tw, th = draw.textsize(text, font)
+    left, top, right, bottom = draw.multiline_textbbox((0, 0), text, font=font, align="center")
+    if right - left > WIDTH or bottom - top > HEIGHT:
+        font = ImageFont.truetype(FONT, int(0.8 * TITLE_FONT_SIZE))
+        left, top, right, bottom = draw.multiline_textbbox((0, 0), text, font=font, align="center")
 
-    tx = WIDTH / 2 - tw / 2
-    ty = HEIGHT / 2 - th / 2
+    tx = (WIDTH - left - right) / 2
+    ty = (HEIGHT - top - bottom) / 2
     
     draw.text((tx, ty), text, WHITE_COLOR, font=font, stroke_width=2, align="center", spacing=0)
     draw.text((tx, ty), text, TITLE_COLOR, font=font, align="center", spacing=4)

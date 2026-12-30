@@ -64,10 +64,6 @@ I explain how I came up with this particular data model in this [appendix page](
 
 You don't need to get too formal or technical with these diagrams. They're just a starting point, not a perfect, final description of how your app will work. Also, the data model which I made isn't the only possible one for this app. Feel free to make your own and do it differently.
 
-{% from 'mail.html' import mailchimp %}
-{{ mailchimp("Get alerted when I publish new blog posts", "Enter your email address", "Subscribe") }}
-
-
 # Webpage wireframes
 
 Now we have an idea of how our users will interact with the app and we know how we will structure our data. Next, we design our user interfaces. I suggest you create a rough [wireframe](https://www.usability.gov/how-to-and-tools/methods/wireframing.html) that describes the user interface for each webpage. Creating wireframes for webpages is a good idea for two reasons:
@@ -117,5 +113,3 @@ I hope you find this blueprint project and design guide helpful. If you actually
 - [How to make your Django project easy to move and share ](https://mattsegal.dev/django-portable-setup.html)
 - [How to polish your GitHub projects when you're looking for a job](https://mattsegal.dev/github-resume-polish.html)
 - [Tips for debugging with Django](https://mattsegal.dev/django-debug-tips.html)
-
-You can also subscribe to my mailing list below for emails when I post new articles.

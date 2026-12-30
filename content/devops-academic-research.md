@@ -107,9 +107,6 @@ Once I become more familiar with the codebase I eventually wrote integration and
 
 Something that stood out to me in this process was that perhaps the most valuable thing I did in that job was one of the easiest things to do. Setting up continuous integration with GitHub took me an hour to two, but it's been paying dividends for ~2 years since. How hard something is to do and how valuable it is are different things.
 
-{% from 'mail.html' import mailchimp %}
-{{ mailchimp("Get alerted when I publish new blog posts", "Enter your email address", "Subscribe") }}
-
 ## Performance improvements
 
 The code was too slow and the case for improving performance was clear. Slowness can be subjective, I've [written a little](https://mattsegal.dev/is-django-too-slow.html) about the different meanings of "slow" in backend web dev, but in this case having to wait 2+ days for a calibration result was obviously way too slow and was our biggest productivity bottleneck.
